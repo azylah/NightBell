@@ -1,0 +1,30 @@
+# Generated packages and build products
+/out/
+/build/
+*.apk
+*.idsig
+*.aab
+*.dex
+*.class
+*.log
+
+# Local signing material and environment files
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+*.pfx
+.keypass
+.env
+.env.*
+keystore.properties
+local.properties
+signing.properties
+
+# IDEs
+.idea/
+.gradle/
+.vscode/
+*.iml
+.DS_Store
